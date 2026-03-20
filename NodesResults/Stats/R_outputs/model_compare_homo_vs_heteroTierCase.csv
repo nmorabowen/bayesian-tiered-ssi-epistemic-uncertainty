@@ -1,0 +1,3 @@
+"call","Model","df","AIC","BIC","logLik","Test","L.Ratio","p-value"
+"lme.formula(fixed = log_edp ~ TierCase + station, data = df,     random = ~1 | run_key, method = ""ML"")",1,20,-209.264102010234,-136.004892407515,124.632051005117,"",NA,NA
+"lme.formula(fixed = log_edp ~ TierCase + station, data = df,     random = ~1 | run_key, weights = nlme::varIdent(form = ~1 |         TierCase), method = ""ML"")",2,35,-264.416071291302,-136.212454486544,167.208035645651,"1 vs 2",85.1519692810688,7.885574710153e-12

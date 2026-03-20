@@ -1,0 +1,6 @@
+attempt,note,score,bfmi_min,bfmi_mean,bfmi_ok,rhat_max,rhat_ok,divergences,div_ok,strict_pass_all,prior_sigma_intercept,prior_sigma_fe,prior_sigma_station,prior_sigma_run,prior_sigma_eps
+1,baseline current priors,-11258613928.794752,1.938460399417816,1.9826424826840228,True,22517229.964118,False,0.0,True,False,8.0,2.0,3.0,0.35,1.2
+2,data-scaled sigma_run (0.467),-4281.28029424133,1.2084016941083948,1.6532320575866988,True,10.603207,False,0.0,True,False,5.0,2.0,3.0,0.4666906675799125,1.2
+3,domain-informed tighter priors,-4536.8637594792535,1.20042549903035,1.799492405207466,True,11.143626,False,0.0,True,False,8.0,1.2,0.6,0.65,0.38
+4,slightly tighter follow-up,-3839.5309775183787,1.175076748491479,1.5948152248162097,True,9.708025,False,0.0,True,False,8.0,1.1,3.0,0.62,0.35
+5,sensitivity around current best,-3839.5309775183787,1.175076748491479,1.5948152248162097,True,9.708025,False,0.0,True,False,8.0,1.1,3.0,0.62,0.35
